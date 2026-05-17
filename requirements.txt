@@ -1,0 +1,14 @@
+streamlit
+sentence-transformers
+numpy
+pandas
+scikit-learn
+psutil
+plotly
+tqdm
+psycopg2-binary
+chromadb
+qdrant-client
+pypdf
+torchvision
+torch
